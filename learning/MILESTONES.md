@@ -6,8 +6,8 @@ the amplitudes for a single click, establish the two-photon frontier, and
 trace how adding matched photons changes the achievable fidelity.
 
 The [educational bridge](ANCHOR_BRIDGE.md) gives targeted readings in Kok et
-al., notation and worked examples. The scientific pages provide formal
-statements and proofs.
+al. and Watrous, notation and worked examples. The scientific pages provide
+formal statements and proofs. In the [one-auxiliary qutrit problem](../science/qutrit-one-auxiliary.md), apply the record accounting from M07–M12, the count-tree bound from M13–M21 and the hidden-sector relation from M22–M30. Use the qutrit ceiling as a check that the chosen local filters preserve the same accepted mass in both hidden sectors.
 
 | Milestones | Understand |
 |---|---|
