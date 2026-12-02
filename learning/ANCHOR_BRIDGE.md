@@ -7,7 +7,7 @@ local corrections will align their newly shared state. The experiment asks
 two questions about the same record: how often it heralds a pair, and how
 close the accepted pair is to a Bell state.
 
-The educational anchor is **Pieter Kok, W. J. Munro, Kae Nemoto, T. C. Ralph,
+For the optical ingredients, use **Pieter Kok, W. J. Munro, Kae Nemoto, T. C. Ralph,
 Jonathan P. Dowling, and G. J. Milburn, _Linear optical quantum computing with
 photonic qubits_, Reviews of Modern Physics 79, 135–174 (2007)**.
 [Publisher record](https://doi.org/10.1103/RevModPhys.79.135).
@@ -30,6 +30,18 @@ acceptance and fidelity, the fermionic normalization argument, and the
 single-mismatch photon-number law come from the project. The
 [related-work account](../references/RELATED_WORK.md) identifies the primary
 sources for the ideal pairwise analyzer and earlier fusion schemes.
+
+## Qutrit endpoint filters
+
+The common reference with [Quantum Repeater Cut Law](https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law) is John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2018). [Author's copy](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf).
+
+| Section | Apply it to the qutrit experiment |
+| --- | --- |
+| 2.3.1, Two equivalent definitions of measurements | Keep the count-dependent remote operator and its trace together before reporting a conditional fidelity. |
+| 6.1.2, Separable maps and the LOCC paradigm | Refine endpoint filters into product Kraus operators and use the successful completeness inequality. |
+| 6.2.1, Entanglement transformation | Compare sorted Schmidt tails, then derive the capped singular-value solution for a fixed matched count record. |
+
+Work through the [qutrit calculation](../science/qutrit-one-auxiliary.md) at squared overlap $`\mu=0.8`$. At the ceiling $`13/15`$, the common sector is a maximally entangled qutrit and the tagged sector has overlap $`1/3`$. Both sectors pass the endpoint filter with the same probability. Multiplying by the probability of each relay record and summing gives the unconditional yield.
 
 ## Conventions that affect the result
 
