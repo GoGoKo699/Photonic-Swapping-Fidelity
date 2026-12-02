@@ -15,7 +15,7 @@ At every even $`N=2k`$, two independent three-port interferometers and a pair of
 Fix a full detector record with accessible occupations $`n_i`$, so $`\sum_i n_i=N`$. Choose a pure ancillary input first. In the private-mode sector, the detector record admits one amplitude vector $`r_i`$ on the two remote qubits for each output mode $`i`$ that could hold the $`w`$ photon. These vectors include the $`1/2`$ amplitude factor from the two Bell pairs. Each $`r_i`$ is a product vector. Fixing the private photon's assignment leaves a one-photon amplitude for port A and an independent counting amplitude for port B and the common-mode ancillary inputs. Tracing the orthogonal hidden records gives the unnormalized remote state
 
 ```math
-R_w=\sum_{i:n_i>0}|r_i\rangle\langle r_i|.
+R_w=\sum_{i:n_i\gt 0}|r_i\rangle\langle r_i|.
 ```
 
 The second-quantized relabeling operator
@@ -28,7 +28,7 @@ commutes with every hidden-mode-independent passive interferometer. At the input
 
 ```math
 R_u=|s\rangle\langle s|,
-\qquad s=\sum_{i:n_i>0}\sqrt{n_i} r_i.
+\qquad s=\sum_{i:n_i\gt 0}\sqrt{n_i} r_i.
 ```
 
 For adaptive passive circuits, model each destructive count by measuring the occupation of a mode and setting that mode aside. Future interferometers act only on the remaining modes. Each complete count history fixes the sequence of interferometers. The occupation projectors for the history and the interferometers along it commute with the relabeling operator on all modes, including the counted modes that have been set aside. Given a complete assignment of the private photon in that history, all projectors and optical transformations factor by species. This gives the same relabeling relation and product-vector property. Classical rejection or randomized acceptance can be decomposed into the resulting fine records.
@@ -114,7 +114,7 @@ The inequality uses $`Z\le 6`$ and $`(1-2/N)^{N-2}\ge e^{-2}`$. Thus the total a
 For the remaining cases $`N=3,5`$, use $`N`$ measured outputs and accept one photon in each. Let $`u_j=(|0\rangle+e^{2\pi i j/N}|1\rangle)/\sqrt{2}`$ for $`0\le j<N`$. These logical qubit vectors satisfy $`\sum_j |u_j\rangle\langle u_j|=NI/2`$. Use $`N`$ ancillary source modes $`C_j`$, with the pure state
 
 ```math
-|\mathrm{anc}\rangle=\binom{N}{2}^{-1/2}\sum_{i<j}|1_{\{0,\ldots,N-1\}\setminus\{i,j\}}\rangle_C .
+|\mathrm{anc}\rangle=\binom{N}{2}^{-1/2}\sum_{i\lt j}|1_{\{0,\ldots,N-1\}\setminus\{i,j\}}\rangle_C .
 ```
 
 Each basis vector has one photon in every ancillary input except the omitted pair. The single-photon amplitudes to selected output $`j`$ are

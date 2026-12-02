@@ -48,9 +48,9 @@ The last inequality follows from $`(1-xy)^2-(1-x^2)(1-y^2)=(x-y)^2`$. Every comp
 For a static circuit the source columns of $`U`$ are orthonormal, including when it uses added vacuum modes. The minors of any two of those columns form a norm-one column of $`\wedge^2 U`$. Summing the squared components in the local wedge gives
 
 ```math
-\sum_{i<j}\Vert a_i\wedge a_j\Vert ^2=\sum_{a<a'}\lambda_a\lambda_{a'}=B_\lambda/2,
+\sum_{i\lt j}\Vert a_i\wedge a_j\Vert ^2=\sum_{a\lt a'}\lambda_a\lambda_{a'}=B_\lambda/2,
 \qquad
-\sum_{i<j}\Vert b_i\wedge b_j\Vert ^2=B_\nu/2.
+\sum_{i\lt j}\Vert b_i\wedge b_j\Vert ^2=B_\nu/2.
 ```
 
 Cauchy–Schwarz gives $`\sum_{i<j} D_{ij}\leq\sqrt{B_\lambda B_\nu}/2`$.
