@@ -43,7 +43,7 @@ For a maximally entangled target $`B`$, the product-vector overlap bound gives $
 \le \frac{N}{2}\mathrm{Tr}R_w.
 ```
 
-Write $`b=\mathrm{Tr}R_w`$ and $`z=\langle B|R_u|B\rangle`$. A positive-probability herald with $`0\le\mu<1`$ has $`b>0`$, since $`R_w=0`$ forces every $`r_i=0`$ and hence $`R_u=0`$. The unnormalized remote state is $`R=\mu R_u+(1-\mu)R_w`$. Since $`\mathrm{Tr}R_u\ge z`$,
+Write $`b=\mathrm{Tr}R_w`$ and $`z=\langle B|R_u|B\rangle`$. A positive-probability herald with $`0\le\mu\lt 1`$ has $`b>0`$, since $`R_w=0`$ forces every $`r_i=0`$ and hence $`R_u=0`$. The unnormalized remote state is $`R=\mu R_u+(1-\mu)R_w`$. Since $`\mathrm{Tr}R_u\ge z`$,
 
 ```math
 \frac{\langle B|R|B\rangle}{\mathrm{Tr}R}
@@ -80,7 +80,7 @@ F=\frac{\mu k+(1-\mu)/2}{\mu k+1-\mu},
 p=\frac{(1-1/k)^{2k-2}}{8}\left(\mu+\frac{1-\mu}{k}\right).
 ```
 
-For $`k=1`$ the power is interpreted as one, since the ancillary modes are vacant. At fixed $`0<\mu<1`$, the infidelity is asymptotic to $`(1-\mu)/(\mu N)`$, and $`p\to\mu/(8e^2)`$. For example, $`\mu=1/2`$ and $`N=8`$ give $`F=0.9`$ at an acceptance probability of 1.39046%. With two photons the fidelity bound at this overlap is $`0.75`$.
+For $`k=1`$ the power is interpreted as one, since the ancillary modes are vacant. At fixed $`0\lt \mu\lt 1`$, the infidelity is asymptotic to $`(1-\mu)/(\mu N)`$, and $`p\to\mu/(8e^2)`$. For example, $`\mu=1/2`$ and $`N=8`$ give $`F=0.9`$ at an acceptance probability of 1.39046%. With two photons the fidelity bound at this overlap is $`0.75`$.
 
 ## Exact fidelity at odd photon number
 
@@ -111,7 +111,7 @@ p_u=\frac{(1-2/N)^{N-2}}{72Z}\ge \frac{1}{432e^2}.
 
 The inequality uses $`Z\le 6`$ and $`(1-2/N)^{N-2}\ge e^{-2}`$. Thus the total acceptance is at least $`\mu/(432e^2)`$ along this odd sequence. The ancillary input is a coherent superposition of three source occupations.
 
-For the remaining cases $`N=3,5`$, use $`N`$ measured outputs and accept one photon in each. Let $`u_j=(|0\rangle+e^{2\pi i j/N}|1\rangle)/\sqrt{2}`$ for $`0\le j<N`$. These logical qubit vectors satisfy $`\sum_j |u_j\rangle\langle u_j|=NI/2`$. Use $`N`$ ancillary source modes $`C_j`$, with the pure state
+For the remaining cases $`N=3,5`$, use $`N`$ measured outputs and accept one photon in each. Let $`u_j=(|0\rangle+e^{2\pi i j/N}|1\rangle)/\sqrt{2}`$ for $`0\le j\lt N`$. These logical qubit vectors satisfy $`\sum_j |u_j\rangle\langle u_j|=NI/2`$. Use $`N`$ ancillary source modes $`C_j`$, with the pure state
 
 ```math
 |\mathrm{anc}\rangle=\binom{N}{2}^{-1/2}\sum_{i\lt j}|1_{\{0,\ldots,N-1\}\setminus\{i,j\}}\rangle_C .
