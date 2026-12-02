@@ -22,7 +22,7 @@ statements and proofs.
 
 **Question.** How can a single photon carry one logical value among several?
 
-**Target.** Represent qubit values by occupying one of two orthogonal visible modes, and extend this encoding to $d$ modes for a qudit.
+**Target.** Represent qubit values by occupying one of two orthogonal visible modes, and extend this encoding to $`d`$ modes for a qudit.
 
 **Dependencies.** None.
 
@@ -34,7 +34,7 @@ statements and proofs.
 
 **Question.** Why does adding a photon to an occupied mode give an occupation-dependent amplitude?
 
-**Target.** Read $|n\rangle=(a^\dagger)^n|0\rangle/\sqrt{n!}$ and derive the ladder coefficient $\sqrt{n+1}$.
+**Target.** Read $`|n\rangle=(a^\dagger)^n|0\rangle/\sqrt{n!}`$ and derive the ladder coefficient $`\sqrt{n+1}`$.
 
 **Dependencies.** M01.
 
@@ -98,7 +98,7 @@ statements and proofs.
 
 **Dependencies.** M01, M03, M06.
 
-**Connection.** For two maximally entangled links, the transpose of a central measurement effect, scaled by $d^{-2}$, gives the remote state before normalization.
+**Connection.** For two maximally entangled links, the transpose of a central measurement effect, scaled by $`d^{-2}`$, gives the remote state before normalization.
 
 **Sources.** [Anchor II.F–G](ANCHOR_BRIDGE.md#targeted-reading) and [optical model](../science/model.md).
 
@@ -118,11 +118,11 @@ statements and proofs.
 
 **Question.** Which denominator changes when we reject more click patterns?
 
-**Target.** Distinguish a branch probability $p$, total acceptance $A$, accepted conditional fidelity $F$, and weighted fidelity $AF$.
+**Target.** Distinguish a branch probability $`p`$, total acceptance $`A`$, accepted conditional fidelity $`F`$, and weighted fidelity $`AF`$.
 
 **Dependencies.** M06–M08.
 
-**Connection.** Branch contributions to $AF$ add linearly, even when different patterns have different conditional fidelities.
+**Connection.** Branch contributions to $`AF`$ add linearly, even when different patterns have different conditional fidelities.
 
 **Sources.** [Conventions and worked example](ANCHOR_BRIDGE.md#conventions-that-affect-the-result) and [optical model](../science/model.md).
 
@@ -168,7 +168,7 @@ statements and proofs.
 
 **Question.** What does a record with two different output ports imply about the source of each photon?
 
-**Target.** Write its two compatible assignments as remote product vectors $r,s$ and place their hidden-label states in the same order as the counted ports.
+**Target.** Write its two compatible assignments as remote product vectors $`r,s`$ and place their hidden-label states in the same order as the counted ports.
 
 **Dependencies.** M04, M06–M07, M12.
 
@@ -192,7 +192,7 @@ statements and proofs.
 
 **Question.** Can an individually rare record yield greater normalized negativity?
 
-**Target.** Decompose the branch into one coherent rank-two contribution and a separable remainder. Use the trace and wedge bounds to show that normalized negativity is at most $|\mu|/2$.
+**Target.** Decompose the branch into one coherent rank-two contribution and a separable remainder. Use the trace and wedge bounds to show that normalized negativity is at most $`|\mu|/2`$.
 
 **Dependencies.** M10–M11, M14.
 
@@ -228,7 +228,7 @@ statements and proofs.
 
 **Question.** How does an upper bound on negativity constrain the Bell score?
 
-**Target.** Partially transpose the maximally entangled target projector into $\mathrm{SWAP}/d$ and apply trace-norm duality to obtain $pF\le(p+2\mathcal N)/d$.
+**Target.** Partially transpose the maximally entangled target projector into $`\mathrm{SWAP}/d`$ and apply trace-norm duality to obtain $`pF\le(p+2\mathcal N)/d`$.
 
 **Dependencies.** M08–M10, M15–M17.
 
@@ -252,11 +252,11 @@ statements and proofs.
 
 **Question.** How do you realize an arbitrary positive acceptance?
 
-**Target.** Find the distinct-rail mass $B_\lambda=1-\sum_i\lambda_i^2$ for equal Schmidt probabilities $\lambda_i$ at the two sources. Thin those records for $A\le B_\lambda$. For $A>B_\lambda$, include the requested mass of product records.
+**Target.** Find the distinct-rail mass $`B_\lambda=1-\sum_i\lambda_i^2`$ for equal Schmidt probabilities $`\lambda_i`$ at the two sources. Thin those records for $`A\le B_\lambda`$. For $`A>B_\lambda`$, include the requested mass of product records.
 
 **Dependencies.** M09, M16, M18–M19.
 
-**Connection.** The product records add the separable baseline $1/d$ to the conditional average while the total entangled contribution stays fixed.
+**Connection.** The product records add the separable baseline $`1/d`$ to the conditional average while the total entangled contribution stays fixed.
 
 **Sources.** [Worked example](ANCHOR_BRIDGE.md#worked-example-with-two-photons) and [two-photon frontier](../science/two-photon-frontier.md).
 
@@ -264,11 +264,11 @@ statements and proofs.
 
 **Question.** What performance remains possible for any two-photon optical analyzer in this model?
 
-**Target.** Combine the attainable construction with the converse to obtain $AF=[A+|\mu|\min(A,B_\lambda)]/d$ for matched spectra. Read its corner and distinguish the dimension-$d$ fidelity target from the rank-two entangled branch.
+**Target.** Combine the attainable construction with the converse to obtain $`AF=[A+|\mu|\min(A,B_\lambda)]/d`$ for matched spectra. Read its corner and distinguish the dimension-$`d`$ fidelity target from the rank-two entangled branch.
 
 **Dependencies.** M15–M20.
 
-**Connection.** A plateau at small $A$ identifies an access limit which forces a resource change to lift peak fidelity.
+**Connection.** A plateau at small $`A`$ identifies an access limit which forces a resource change to lift peak fidelity.
 
 **Sources.** [Two-photon frontier](../science/two-photon-frontier.md).
 
@@ -276,11 +276,11 @@ statements and proofs.
 
 **Question.** Which mismatch model supports a sharp auxiliary-photon law?
 
-**Target.** Split the susceptible photon into components of hidden states $u$ and $w$ with squared weights $\mu$ and $1-\mu$. Identify the requirement that all other photons, including auxiliaries, use $u$.
+**Target.** Split the susceptible photon into components of hidden states $`u`$ and $`w`$ with squared weights $`\mu`$ and $`1-\mu`$. Identify the requirement that all other photons, including auxiliaries, use $`u`$.
 
 **Dependencies.** M04, M07, M21.
 
-**Connection.** Passive blind optics conserve the number of $w$-photons, so the two sectors combine as a mixture after hidden labels are discarded.
+**Connection.** Passive blind optics conserve the number of $`w`$-photons, so the two sectors combine as a mixture after hidden labels are discarded.
 
 **Sources.** [Ancillary model](../science/ancillary-photons.md).
 
@@ -288,7 +288,7 @@ statements and proofs.
 
 **Question.** How can tagged fine-grained records constrain the matching one?
 
-**Target.** Relabel $w$ to $u$ in each compatible detection port. Derive the weight $\sqrt{n_i}$ for port $i$ with total recorded occupation $n_i$.
+**Target.** Relabel $`w`$ to $`u`$ in each compatible detection port. Derive the weight $`\sqrt{n_i}`$ for port $`i`$ with total recorded occupation $`n_i`$.
 
 **Dependencies.** M02–M03, M06, M22.
 
@@ -300,11 +300,11 @@ statements and proofs.
 
 **Question.** Why can the tagged fine-grained branches have weak Bell overlap even with entangled auxiliaries?
 
-**Target.** Assign the unique detectable $w$ photon to its source. Its remote state factors from the state associated with the detected $u$ photons and the other endpoint.
+**Target.** Assign the unique detectable $`w`$ photon to its source. Its remote state factors from the state associated with the detected $`u`$ photons and the other endpoint.
 
 **Dependencies.** M07–M08, M22–M23.
 
-**Connection.** Each tagged product vector has squared overlap at most $1/d$ times its norm squared against a rank-$d$ maximally entangled target.
+**Connection.** Each tagged product vector has squared overlap at most $`1/d`$ times its norm squared against a rank-$`d`$ maximally entangled target.
 
 **Sources.** [Ancillary converse](../science/ancillary-photons.md).
 
@@ -312,7 +312,7 @@ statements and proofs.
 
 **Question.** What limits the confidence of a successful herald when the number of supplied photons is fixed?
 
-**Target.** Apply Cauchy–Schwarz to the relabeled amplitudes using $\sum_i n_i=N$, then use the product overlap bound to constrain the normalized total score.
+**Target.** Apply Cauchy–Schwarz to the relabeled amplitudes using $`\sum_i n_i=N`$, then use the product overlap bound to constrain the normalized total score.
 
 **Dependencies.** M09, M23–M24.
 
@@ -324,7 +324,7 @@ statements and proofs.
 
 **Question.** How can a passive circuit favor the desired hidden state without reading it?
 
-**Target.** Analyze one output of the three-port circuit seeded by a $(k-1)$-photon Fock state. Show why the accepted matched amplitude gains $\sqrt{k}$ compared with the tagged case.
+**Target.** Analyze one output of the three-port circuit seeded by a $`(k-1)`$-photon Fock state. Show why the accepted matched amplitude gains $`\sqrt{k}`$ compared with the tagged case.
 
 **Dependencies.** M02–M03, M22–M23.
 
@@ -336,7 +336,7 @@ statements and proofs.
 
 **Question.** How does the circuit use this preference and still create a Bell state?
 
-**Target.** For even $N=2k$, accept $k$ photons in each of two monitored rail outputs. Check that only opposite logical inputs contribute and that their matched amplitudes are equal. For odd $N$, identify the two empty positions in the ancillary superposition that the signals must occupy.
+**Target.** For even $`N=2k`$, accept $`k`$ photons in each of two monitored rail outputs. Check that only opposite logical inputs contribute and that their matched amplitudes are equal. For odd $`N`$, identify the two empty positions in the ancillary superposition that the signals must occupy.
 
 **Dependencies.** M13–M14, M25–M26.
 
@@ -348,11 +348,11 @@ statements and proofs.
 
 **Question.** Does approaching high fidelity require a rapidly vanishing chance of a herald?
 
-**Target.** Combine the ceiling and attainable probabilities when $\mu$ is fixed in $(0,1)$. Relate $N$ photons per attempt to $N/p$ photons per herald, where $p$ is the acceptance probability.
+**Target.** Combine the ceiling and attainable probabilities when $`\mu`$ is fixed in $`(0,1)`$. Relate $`N`$ photons per attempt to $`N/p`$ photons per herald, where $`p`$ is the acceptance probability.
 
 **Dependencies.** M09, M25, M27.
 
-**Connection.** The order $1/\epsilon$ at target infidelity $\epsilon$ follows from the bound and from the positive limiting acceptance of the ideal circuit.
+**Connection.** The order $`1/\epsilon`$ at target infidelity $`\epsilon`$ follows from the bound and from the positive limiting acceptance of the ideal circuit.
 
 **Sources.** [Ancillary resource law](../science/ancillary-photons.md).
 
@@ -360,7 +360,7 @@ statements and proofs.
 
 **Question.** What becomes of the ideal result when a detector misses some of the supplied photons?
 
-**Target.** For independent uniform efficiency $\eta$ and no dark counts, determine how requiring all $N$ counts changes acceptance. Identify why the calculation depends on the all-count rule and fixed supplied photon number.
+**Target.** For independent uniform efficiency $`\eta`$ and no dark counts, determine how requiring all $`N`$ counts changes acceptance. Identify why the calculation depends on the all-count rule and fixed supplied photon number.
 
 **Dependencies.** M06, M22, M27–M28.
 
