@@ -1,0 +1,20 @@
+# Photonic Swapping Fidelity
+
+> Exact fidelity bounds and passive optical constructions for heralded entanglement swapping with unobserved photon mismatch.
+
+## Scientific routes
+
+- [Overview](README.md): two-photon ceiling, ancillary circuit and resource consequences.
+- [Operational model](science/model.md): source promises, allowed optics, detector access and fidelity convention.
+- [Two-photon frontier](science/two-photon-frontier.md): negativity bound for each click, budget over all clicks and achievability.
+- [Matched auxiliaries](science/ancillary-photons.md): the one-tag relabeling relation, sharp confidence bound and Fock circuit.
+- [Resource and loss](science/interpretation.md): expected supplied photons, throughput and the all-count detector-loss penalty.
+- [Related work](references/RELATED_WORK.md): inherited results and closest prior fusion models.
+
+## Learning and reproduction
+
+- [Milestones](learning/MILESTONES.md): 30 questions and learning targets.
+- [Educational bridge](learning/ANCHOR_BRIDGE.md): selected textbook-level source and connections to the calculations.
+- [Verification](verification/README.md): commands, expected outputs and finite scope.
+
+Compare fidelities conditional on acceptance at the central station. Keep the acceptance probability distinct from the ideal conditional fidelity. The auxiliary result assumes a single potentially mismatched logical photon and supplied clean ancillary photons in one common mode.

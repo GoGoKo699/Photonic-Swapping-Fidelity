@@ -15,10 +15,10 @@ The photonic rail blocks $A$ and $B$ are disjoint input mode sets. The spectra a
 Each photon carries an additional hidden mode. Its Hilbert space is the same for both photons. Source labels identify the slots in their joint hidden input state $\sigma$, which is independent of the logical rails and remote registers. The exchange parameter is
 
 $$
-\mu=\operatorname{Tr}(S\sigma),
+\mu=\mathrm{Tr}(S\sigma),
 $$
 
-where $S$ exchanges the hidden states in the two slots. For independently prepared pure hidden states $u,v$, this is $|\langle u|v\rangle|^2$. Independent mixed hidden states give $\operatorname{Tr}(\sigma_A\sigma_B)$. A correlated hidden state may give negative $\mu$. The formulas use $|\mu|$ for signed exchange with known sign. Calibration of that sign and of the input rail bases is part of the access model.
+where $S$ exchanges the hidden states in the two slots. For independently prepared pure hidden states $u,v$, this is $|\langle u|v\rangle|^2$. Independent mixed hidden states give $\mathrm{Tr}(\sigma_A\sigma_B)$. A correlated hidden state may give negative $\mu$. The formulas use $|\mu|$ for signed exchange with known sign. Calibration of that sign and of the input rail bases is part of the access model.
 
 ## Central station
 
@@ -28,13 +28,13 @@ A complete record includes all count outcomes. Early rejection or early acceptan
 
 ## What is optimized
 
-For record $y$, write $K_y$ for the unnormalized remote output after any endpoint correction and $p_y=\operatorname{Tr} K_y$. The probability of accepting the supplied pair of links is $A=\sum_{y\text{ accepted}}p_y$. The homogeneous negativity and singlet-fraction witness use
+For record $y$, write $K_y$ for the unnormalized remote output after any endpoint correction and $p_y=\mathrm{Tr} K_y$. The probability of accepting the supplied pair of links is $A=\sum_{y\text{ accepted}}p_y$. The homogeneous negativity and singlet-fraction witness use
 
 $$
-\mathcal N(K)=\frac{\|K^{T_B}\|_1-\operatorname{Tr}K}{2},
+\mathcal N(K)=\frac{\|K^{T_B}\|_1-\mathrm{Tr}K}{2},
 \qquad |\Phi_d\rangle=\frac1{\sqrt d}\sum_{a=1}^d|a,a\rangle.
 $$
 
 We optimize $\sum_y\mathcal N(K_y)$ and $\sum_y \langle \Phi_d|K_y|\Phi_d\rangle$ separately over accepted records. Dividing by $A>0$ gives the average conditional figures of merit. At $A=0$, the weighted quantities are zero and the conditional quantities are undefined. The matched-spectrum construction can also attain both figures after correcting and erasing the record.
 
-The supplied-ancilla model is a separate extension. Its sole potentially mismatched photon has hidden state $\sqrt\mu\,u+\sqrt{1-\mu}\,w$ with $w\perp u$ and $0\leq\mu\leq 1$. The other link photon and all supplied ancillary photons occupy hidden mode $u$. The supplied ancillas occupy a sector with a fixed total photon number, are independent of the two links, and initially avoid the potentially mismatched source's rail block. This replaces the general two-photon exchange model with a specific many-photon preparation. The quoted photon cost counts all supplied photons and attempts. Fock state preparation, synchronization, and detector inefficiency are separate physical costs.
+The supplied-ancilla model is a separate extension. Its sole potentially mismatched photon has hidden state $\sqrt\mu\,u+\sqrt{1-\mu}\,w$ with $w\perp u$ and $0\leq\mu\leq 1$. The other link photon and all supplied ancillary photons occupy hidden mode $u$. The supplied ancillas occupy a sector with a fixed total photon number, are independent of the two links, and occupy input modes disjoint from both logical rail blocks. This replaces the general two-photon exchange model with a specific many-photon preparation. The quoted photon cost counts all supplied photons and attempts. Fock state preparation, synchronization, and detector inefficiency are separate physical costs.

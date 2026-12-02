@@ -2,13 +2,13 @@
 
 **Can a passive Bell analyzer undo mismatch between two photons by accepting fewer clicks?** With two input photons and detectors that cannot read the mismatched mode, the best conditional Bell fidelity is $\tfrac{1+\mu}{2}$, where $\mu$ is the squared overlap of their hidden modes. A balanced analyzer reaches that fidelity on half of all attempts. Restricting acceptance further leaves the same ceiling.
 
-Supplying perfectly matched auxiliary photons changes the bound. If one logical photon has overlap $\mu$ with the common mode of all the other photons, the maximum conditional Bell fidelity for any even total photon count $N$ is
+Supplying perfectly matched auxiliary photons changes the bound. If one logical photon has overlap $\mu$ with the common mode of all the other photons, the maximum conditional Bell fidelity for any total photon count $N\ge 2$ is
 
 ```math
 F_{\max}(N,\mu)=\frac{\mu N+1-\mu}{\mu N+2(1-\mu)}.
 ```
 
-Two matched Fock states and one three-port interferometer per rail attain this bound. At fixed $0<\mu<1$, the probability of the chosen herald tends to $\mu/(8e^2)$. Counting failures, the ideal prepared-photon cost of reaching infidelity $\epsilon$ is of order $1/\epsilon$. For example, at $\mu=0.8$ the two-photon fidelity ceiling is $0.9$. Eight photons give $F=0.9706$ on the specified Fock-state herald, which occurs on about $1.89\%$ of attempts.
+For even $N$, two matched Fock states and one three-port interferometer per rail attain this bound. A separate construction covers odd counts. At fixed $0<\mu<1$, the probability of the chosen herald tends to $\mu/(8e^2)$. Counting failures, the ideal prepared-photon cost of reaching infidelity $\epsilon$ is of order $1/\epsilon$. For example, at $\mu=0.8$ the two-photon fidelity ceiling is $0.9$. Eight photons give $F=0.9706$ on the specified Fock-state herald, which occurs on about $1.89\%$ of attempts.
 
 ## Read the science
 
